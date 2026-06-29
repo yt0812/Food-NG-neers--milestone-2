@@ -1,0 +1,24 @@
+* [33mcommit 3b585adc2af5f8a84b8218cf2522194744b8f3ea[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32madd-homepage[m[33m)[m
+[31m|[m Author: Yap Ting <lyting06@gmail.com>
+[31m|[m Date:   Sat May 30 01:47:42 2026 +0800
+[31m|[m 
+[31m|[m     made the homepage, replacing the icon buttons with buttons first and the counters with text only
+[31m|[m   
+*   [33mcommit b2413a4be64b093624642d7994b25b09d4bd9ebf[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+[32m|[m[33m\[m  Merge: afcaf10 d4de62e
+[32m|[m [33m|[m Author: wen ning <wongwenning2006@gmail.com>
+[32m|[m [33m|[m Date:   Sat May 30 01:32:32 2026 +0800
+[32m|[m [33m|[m 
+[32m|[m [33m|[m     Resolve merge conflicts using local files
+[32m|[m [33m|[m 
+[32m|[m * [33mcommit d4de62ed1a2fbdaa93f625a758dbb4837eb267d9[m
+[32m|[m   Author: wongwenning2006-cloud <wongwenning2006@gmail.com>
+[32m|[m   Date:   Mon May 11 12:06:15 2026 +0800
+[32m|[m   
+[32m|[m       Initial commit
+[32m|[m 
+* [33mcommit afcaf104390eefc30e44eab38bae8fe8b7fe8e70[m
+  Author: wen ning <wongwenning2006@gmail.com>
+  Date:   Sat May 30 01:22:09 2026 +0800
+  
+      basic code

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419004822393",
+    "project_id": "thymetoeat-image-upload",
+    "storage_bucket": "thymetoeat-image-upload.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419004822393:android:4bb2f6d651e37c8b4eb5a8",
+        "android_client_info": {
+          "package_name": "com.example.thymetoeat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9TJXiIsL08WB--NCKQH7Pjid7n_WpXzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

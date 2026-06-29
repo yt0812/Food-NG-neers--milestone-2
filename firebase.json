@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "thymetoeat-image-upload",
+          "appId": "1:419004822393:android:4bb2f6d651e37c8b4eb5a8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "thymetoeat-image-upload",
+          "configurations": {
+            "android": "1:419004822393:android:4bb2f6d651e37c8b4eb5a8",
+            "ios": "1:419004822393:ios:6584030015e47bb54eb5a8",
+            "macos": "1:419004822393:ios:6584030015e47bb54eb5a8",
+            "web": "1:419004822393:web:2267199ee5afbaed4eb5a8",
+            "windows": "1:419004822393:web:1a2ab16f64f1c9814eb5a8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
